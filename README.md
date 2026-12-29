@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Leelam Yadu 👋
 
-<!--
-**leeonloop/leeonloop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer | Java Developer | Gen AI**
+📍 Bangalore, India
 
-Here are some ideas to get you started:
+Backend engineer building with Java and Spring Boot, now adding Python, LLMs and RAG to build production AI systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills
+- Languages: Java, Python, SQL
+- Backend: Spring Boot, Spring Data JPA, Hibernate, REST APIs, Microservices
+- Gen AI: LLM, RAG, Prompt Engineering
+- Database: MySQL, PostgreSQL
+- Testing: Selenium WebDriver, Cucumber, TestNG, JUnit, Mockito
+- Tools: Git, GitHub, Maven, Postman
+
+## 💼 Experience
+Software Engineer @ Capgemini (Dec 2025 – Present, Bangalore)
+
+## 🚀 Projects
+- Namami Gange AI Assistant — Python, React Native, LLM, RAG
+- Flight Booking System — Java, Spring Boot, MySQL
+
+## 🏆 Achievements
+- Smart India (SIH) 2024 Finalist
+- Infosys Certified Java Programmer
+
+## 📫 Connect
+- LinkedIn: https://www.linkedin.com/in/leelam-yadu
+- Email: leelamyadu29@gmail.com
